@@ -1,0 +1,6 @@
+{
+  "name": "agent-sara-monitor-de-precios-de-criptomo-mort871b",
+  "version": "1.0.0",
+  "description": "Proyecto de Sara [Gen18]: monitor de precios de criptomonedas con alertas",
+  "main": "index.js"
+}
